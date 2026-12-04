@@ -48,7 +48,7 @@ test -f /opt/examplestep-baked
 - `charly.yml` — the `examplestep-consumer:` candy entity: the plugin-candy
   `candy:` reference, the build-context `run:` step, and the runtime `check:`
   step.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
